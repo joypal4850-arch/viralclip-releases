@@ -1,10 +1,10 @@
 {
-  "version": "3.4",
-  "url": "https://github.com/joypal4850-arch/viralclip-releases/releases/download/v3.4/APK-Viral-Video-Clip-Setup.exe",
-  "sha256": "8261b4c6799d4568d25cab066ebca474b8214999eda0e9165734579e2c312cf8",
-  "notes": "নতুন আপডেট এসেছে! (ভার্সন 3.5)",
-  "size": 263603275,
-  "sig": "c0oc3UjRGcxWWQEaZrv5J2LXjjLDo0V8vjVNF8yVPXRCYl_Rb80kIMfNGrDShkLIZ6bU1B7GIFFmhYsv4iXcBw",
-  "min_version": "3.4",
-  "min_sig": "TOGFlm7rQEESfiUSSMqcIdDPwxCSMWoRou_tpTUNJ1pLf5KVom9c0sAChmvb8vPzVbkpH0wO22vgk8DX1nE3DA"
+  "version": "3.5",
+  "url": "https://github.com/joypal4850-arch/viralclip-releases/releases/download/v3.5/APK-Viral-Video-Clip-Setup.exe",
+  "sha256": "476ef57b3653a907bddd5d64195287efb9b949105a6d30cb4c0ee440b7cef610",
+  "notes": "",
+  "size": 264118582,
+  "sig": "ycvU-3BW50BU94_ObtNTQs0a7pcosl9lAmWDYIce4c0frNRNEf7tyYRHwuCzoxwUUHpFsDZ-E25kzhjoeI7fAA",
+  "min_version": "3.5",
+  "min_sig": "pxI9lQpUeA9m732k_RhtljH6FTi1Flp3zFrdvFPy_LcMgfHnLR9IjjRwVKZ4QyaVeKlnEqH3Ds2sBGw7aEXpDw"
 }
