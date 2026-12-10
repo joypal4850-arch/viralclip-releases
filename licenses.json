@@ -1,12 +1,12 @@
 {
-  "seq": 1796314293,
+  "seq": 1796917782,
   "entries": {
-    "C88A-8EBF-1F41-774F": {
+    "1D79-E181-5C5C-FC24": {
       "t": "p",
-      "iss": 1796314293,
-      "days": 30,
+      "iss": 1796917782,
+      "days": 1,
       "ban": false
     }
   },
-  "sig": "hqyhvvNMFcLlVoB9MGaQbrqx8dTht9w7q1BFdfrEauQwMw68LFffzKj1oz4t_KbajdnJAekBbINJuqUcgWFsBw"
+  "sig": "RRQlsMjLNGu9ghYbLvufYa4IyrjB5d-w6vJiTKXXEizzVymFLUMHBAOz3u0WQcZaDnwq_pgQ5BiM9K2J6HaJAQ"
 }
